@@ -1,4 +1,4 @@
-# CST8919_Lab_2: Algonquin Pet Store using Containers
+# CST8919_Lab_2:
 
 **Student Name**: Faiza Boudehane
 **Student ID**: 041273470
